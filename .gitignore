@@ -1,0 +1,29 @@
+# Python virtual environment
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Models - DO NOT push large weights
+models/
+!models/.gitkeep
+
+# Data - keep instructions, not full dataset
+data/
+!data/README.md
+
+# Logs / artifacts
+*.joblib
+*.bin
+*.pt
+*.ckpt
+
+# OS / editor files
+.vscode/
+.DS_Store
+Thumbs.db
